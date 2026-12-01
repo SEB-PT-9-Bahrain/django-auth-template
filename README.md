@@ -21,6 +21,10 @@ DB_PASSWORD=your-db-password
 python -m venv .venv
 source .venv/scripts/activate
 ```
+6. Install the dependancies:
+```bash
+pip install -r requirements.txt
+```
 
 6. Make the migrations:
 ```bash
