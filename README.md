@@ -26,13 +26,13 @@ source .venv/scripts/activate
 pip install -r requirements.txt
 ```
 
-6. Make the migrations:
+7. Make the migrations:
 ```bash
 python manage.py makemigrations
 python manage.py migrate
 ```
 
-7. Run the server:
+8. Run the server:
 ```bash
 python manage.py runserver
 ```
