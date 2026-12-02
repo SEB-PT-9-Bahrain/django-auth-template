@@ -94,6 +94,7 @@ DATABASES = {
     }
 }
 
+SECRET_KEY = os.environ['SECRET_KEY']
 
 # Password validation
 # https://docs.djangoproject.com/en/6.1/ref/settings/#auth-password-validators

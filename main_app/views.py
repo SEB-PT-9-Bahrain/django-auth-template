@@ -10,7 +10,7 @@ def home(request):
 
 def signup(request):
     if request.user.is_authenticated:
-        return redirect('dashboard')
+        return redirect('/dashboard')
 
     if request.method == 'POST':
         form = UserCreationForm(request.POST)

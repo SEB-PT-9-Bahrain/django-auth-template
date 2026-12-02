@@ -13,6 +13,7 @@ rm README.md
 ```
 DB_NAME=your-db-name
 DB_PASSWORD=your-db-password
+SECRET_KEY=super-secret-password-only-you-know
 ```
 4. Create the database with the name you called it in the previous step
 
