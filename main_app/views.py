@@ -5,7 +5,7 @@ from django.shortcuts import redirect, render
 
 
 def home(request):
-    return render(request, 'main_app/home.html')
+    return render(request, 'home.html')
 
 
 def signup(request):
@@ -17,7 +17,7 @@ def signup(request):
         if form.is_valid():
             user = form.save()
             login(request, user)
-            return redirect('dashboard')
+            return redirect('/dashboard')
     else:
         form = UserCreationForm()
 
@@ -26,4 +26,4 @@ def signup(request):
 
 @login_required
 def dashboard(request):
-    return render(request, 'main_app/dashboard.html')
+    return render(request, 'dashboard.html')
